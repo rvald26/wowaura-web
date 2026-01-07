@@ -1,0 +1,947 @@
+/* WoWAura Custom Styles */
+
+/* ===== Color Variables ===== */
+:root {
+    --wow-gold: #ffd700;
+    --wow-blue: #00d4ff;
+    --wow-purple: #9146ff;
+    --alliance-blue: #0078ff;
+    --horde-red: #c41e3a;
+    --dark-bg: #0a0e17;
+    --ice-blue: #4fc3f7;
+    --frost-glow: rgba(79, 195, 247, 0.3);
+}
+
+/* ===== Hero Section Background ===== */
+.gt-hero-section-2.gt-hero-2 {
+    background:
+        linear-gradient(135deg, rgba(10, 14, 23, 0.85) 0%, rgba(15, 23, 42, 0.7) 50%, rgba(10, 14, 23, 0.9) 100%),
+        url('https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1920') !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-attachment: fixed !important;
+    position: relative;
+}
+
+.gt-hero-section-2.gt-hero-2::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background:
+        radial-gradient(ellipse at 20% 50%, rgba(0, 212, 255, 0.1) 0%, transparent 50%),
+        radial-gradient(ellipse at 80% 50%, rgba(145, 70, 255, 0.1) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+/* ===== Centered Hero Content ===== */
+.gt-hero-section-2 .gt-hero-content.text-center {
+    padding: 80px 0;
+}
+
+.hero-logo-wrapper {
+    margin-bottom: 30px;
+}
+
+.hero-logo {
+    max-width: 350px;
+    height: auto;
+    filter: drop-shadow(0 0 30px rgba(0, 212, 255, 0.4));
+    animation: logoGlow 3s ease-in-out infinite;
+}
+
+@keyframes logoGlow {
+    0%, 100% { filter: drop-shadow(0 0 30px rgba(0, 212, 255, 0.4)); }
+    50% { filter: drop-shadow(0 0 50px rgba(0, 212, 255, 0.7)); }
+}
+
+.gt-hero-content.text-center h1 {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    max-width: 700px;
+    margin: 0 auto 40px;
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.gt-hero-content.text-center .gt-hero-button {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+    .hero-logo {
+        max-width: 250px;
+    }
+
+    .hero-description {
+        font-size: 1rem;
+    }
+
+    .gt-hero-content.text-center .gt-hero-button {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* ===== Stats Section with Gradient ===== */
+.gt-brand-section {
+    background: linear-gradient(180deg,
+        rgba(10, 14, 23, 1) 0%,
+        rgba(15, 23, 42, 1) 50%,
+        rgba(10, 14, 23, 1) 100%);
+    position: relative;
+}
+
+.gt-brand-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--wow-blue), transparent);
+}
+
+.gt-brand-section::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--wow-purple), transparent);
+}
+
+/* ===== Realm Section Background ===== */
+.gt-popular-game-section {
+    background:
+        linear-gradient(180deg, rgba(10, 14, 23, 0.95) 0%, rgba(20, 30, 50, 0.9) 100%),
+        url('../images/5-1.png');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+/* ===== Guides Section Background ===== */
+.gt-trending-match {
+    background:
+        linear-gradient(135deg, rgba(10, 14, 23, 0.97) 0%, rgba(15, 23, 42, 0.95) 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.gt-trending-match::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background:
+        radial-gradient(circle at 30% 30%, rgba(0, 212, 255, 0.03) 0%, transparent 30%),
+        radial-gradient(circle at 70% 70%, rgba(145, 70, 255, 0.03) 0%, transparent 30%);
+    animation: slowRotate 60s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes slowRotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* ===== Guilds Section Background ===== */
+.gt-team-section-2 {
+    background:
+        linear-gradient(180deg, rgba(10, 14, 23, 0.95) 0%, rgba(20, 10, 30, 0.9) 50%, rgba(10, 14, 23, 0.95) 100%),
+        url('../images/server-wow-pvp-event.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* ===== Features Section Background ===== */
+.gt-gaming-feature-section {
+    background: linear-gradient(135deg,
+        rgba(10, 14, 23, 1) 0%,
+        rgba(20, 25, 40, 1) 50%,
+        rgba(10, 14, 23, 1) 100%);
+    position: relative;
+}
+
+.gt-gaming-feature-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background:
+        radial-gradient(ellipse at 0% 50%, rgba(0, 212, 255, 0.05) 0%, transparent 40%),
+        radial-gradient(ellipse at 100% 50%, rgba(145, 70, 255, 0.05) 0%, transparent 40%);
+    pointer-events: none;
+}
+
+/* ===== Donation Section Background ===== */
+.gt-pricing-section-2 {
+    background:
+        linear-gradient(135deg, rgba(10, 14, 23, 0.92) 0%, rgba(30, 20, 50, 0.88) 100%),
+        url('../images/59.jpg') !important;
+    background-size: cover !important;
+    background-position: center !important;
+}
+
+/* ===== Download Section Background ===== */
+.gt-cta-download-app-section {
+    background:
+        linear-gradient(180deg, rgba(10, 14, 23, 0.95) 0%, rgba(15, 30, 50, 0.9) 100%),
+        url('../images/server_wow_alianza_vs_horda.jpg') !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-attachment: fixed !important;
+    position: relative !important;
+}
+
+/* ===== News Section Background ===== */
+.gt-news-section-2 {
+    background: linear-gradient(180deg,
+        rgba(10, 14, 23, 1) 0%,
+        rgba(15, 20, 35, 1) 50%,
+        rgba(10, 14, 23, 1) 100%);
+}
+
+/* ===== Newsletter Section ===== */
+.gt-newsletter-section .gt-newsletter-wrapper {
+    background:
+        linear-gradient(135deg, rgba(0, 100, 150, 0.9) 0%, rgba(80, 40, 120, 0.9) 100%),
+        url('../images/62-scaled.jpg') !important;
+    background-size: cover !important;
+    background-position: center !important;
+}
+
+/* ===== Footer Background ===== */
+.gt-footer-section {
+    background: linear-gradient(180deg,
+        rgba(5, 8, 15, 1) 0%,
+        rgba(10, 14, 23, 1) 100%);
+    position: relative;
+}
+
+.gt-footer-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--wow-gold), transparent);
+}
+
+/* ===== Animated Background Particles ===== */
+.hero-particles {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.hero-particles::before,
+.hero-particles::after {
+    content: '';
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    filter: blur(80px);
+    animation: floatParticle 15s ease-in-out infinite;
+}
+
+.hero-particles::before {
+    background: rgba(0, 212, 255, 0.15);
+    top: 20%;
+    left: 10%;
+    animation-delay: 0s;
+}
+
+.hero-particles::after {
+    background: rgba(145, 70, 255, 0.15);
+    bottom: 20%;
+    right: 10%;
+    animation-delay: -7.5s;
+}
+
+@keyframes floatParticle {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    25% { transform: translate(50px, -30px) scale(1.1); }
+    50% { transform: translate(0, -50px) scale(1); }
+    75% { transform: translate(-50px, -30px) scale(0.9); }
+}
+
+/* ===== Frost/Ice Effect for WotLK Theme ===== */
+.frost-border {
+    position: relative;
+}
+
+.frost-border::after {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg,
+        var(--ice-blue),
+        transparent,
+        var(--wow-purple),
+        transparent,
+        var(--ice-blue));
+    background-size: 400% 400%;
+    border-radius: inherit;
+    z-index: -1;
+    animation: frostShimmer 8s ease infinite;
+    opacity: 0.5;
+}
+
+@keyframes frostShimmer {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ===== Glowing Text Effect ===== */
+.glow-text {
+    text-shadow:
+        0 0 10px var(--wow-blue),
+        0 0 20px var(--wow-blue),
+        0 0 30px var(--wow-blue);
+}
+
+/* ===== Ice Crystal Decoration ===== */
+.ice-crystal {
+    position: relative;
+}
+
+.ice-crystal::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 3px;
+    background: linear-gradient(90deg,
+        transparent,
+        var(--ice-blue),
+        var(--wow-blue),
+        var(--ice-blue),
+        transparent);
+}
+
+/* ===== Language Switcher ===== */
+.language-switcher {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-right: 15px;
+}
+
+.language-switcher .lang-btn {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: rgba(255, 255, 255, 0.7);
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+}
+
+.language-switcher .lang-btn:hover {
+    border-color: var(--wow-blue);
+    color: var(--wow-blue);
+}
+
+.language-switcher .lang-btn.active {
+    background: var(--wow-blue);
+    border-color: var(--wow-blue);
+    color: var(--dark-bg);
+}
+
+/* Hide elements based on language */
+[data-lang-en] { display: none; }
+[data-lang-es] { display: block; }
+
+html[lang="en"] [data-lang-en] { display: block; }
+html[lang="en"] [data-lang-es] { display: none; }
+
+html[lang="en"] span[data-lang-en],
+html[lang="es"] span[data-lang-es] { display: inline; }
+html[lang="en"] span[data-lang-es],
+html[lang="es"] span[data-lang-en] { display: none; }
+
+/* ===== Header Enhancements ===== */
+.donate-link {
+    color: var(--wow-gold) !important;
+    font-weight: 600;
+}
+
+.donate-link:hover {
+    text-shadow: 0 0 10px var(--wow-gold);
+}
+
+/* ===== Stats Section ===== */
+.gt-stat-box {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 30px 20px;
+    transition: all 0.3s ease;
+}
+
+.gt-stat-box:hover {
+    transform: translateY(-5px);
+    border-color: var(--wow-blue);
+    box-shadow: 0 10px 30px rgba(0, 212, 255, 0.2);
+}
+
+.gt-stat-icon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, rgba(0, 212, 255, 0.2), rgba(145, 70, 255, 0.2));
+    border-radius: 12px;
+    margin: 0 auto 15px;
+    font-size: 1.5rem;
+    color: var(--wow-blue);
+}
+
+.gt-stat-box h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 5px;
+}
+
+.gt-stat-box p {
+    color: rgba(255, 255, 255, 0.7);
+    margin: 0;
+}
+
+/* ===== Realm Connection Box ===== */
+.realm-connection-box {
+    background: linear-gradient(135deg, rgba(15, 23, 42, 0.9), rgba(30, 41, 59, 0.9));
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 24px;
+    padding: 40px;
+    position: relative;
+    overflow: hidden;
+}
+
+.realm-connection-box::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--wow-blue), var(--wow-purple));
+}
+
+.realm-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.realm-icon {
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--wow-blue), var(--wow-purple));
+    border-radius: 16px;
+    font-size: 2rem;
+    color: white;
+}
+
+.realm-info h3 {
+    font-size: 1.8rem;
+    color: white;
+    margin-bottom: 5px;
+}
+
+.realm-tag {
+    background: var(--wow-purple);
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-left: 10px;
+    vertical-align: middle;
+}
+
+.realm-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.95rem;
+}
+
+.realm-status.online {
+    color: #22c55e;
+}
+
+.status-dot {
+    width: 10px;
+    height: 10px;
+    background: #22c55e;
+    border-radius: 50%;
+    animation: pulse-dot 2s infinite;
+}
+
+@keyframes pulse-dot {
+    0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.4); }
+    50% { opacity: 0.8; box-shadow: 0 0 0 10px rgba(34, 197, 94, 0); }
+}
+
+.realm-details {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    margin-bottom: 20px;
+}
+
+.realm-detail-item {
+    text-align: center;
+}
+
+.realm-detail-item .label {
+    display: block;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.realm-detail-item .value {
+    display: block;
+    color: var(--wow-blue);
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.realm-connect-box {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.realm-connect-box label {
+    display: block;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.85rem;
+    margin-bottom: 10px;
+}
+
+.realmlist-input {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(0, 0, 0, 0.4);
+    border-radius: 8px;
+    padding: 12px 15px;
+}
+
+.realmlist-input code {
+    flex: 1;
+    color: var(--wow-gold);
+    font-size: 1rem;
+    background: none;
+}
+
+.copy-btn {
+    background: var(--wow-blue);
+    border: none;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.copy-btn:hover {
+    background: var(--wow-purple);
+    transform: scale(1.05);
+}
+
+/* ===== Guide Cards ===== */
+.gt-guide-card {
+    background: rgba(15, 23, 42, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.gt-guide-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--wow-blue);
+    box-shadow: 0 20px 40px rgba(0, 212, 255, 0.15);
+}
+
+.gt-guide-image {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
+}
+
+.gt-guide-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.gt-guide-card:hover .gt-guide-image img {
+    transform: scale(1.1);
+}
+
+.gt-guide-content {
+    padding: 25px;
+}
+
+.guide-category {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--wow-blue), var(--wow-purple));
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.gt-guide-content h3 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+
+.gt-guide-content h3 a {
+    color: white;
+}
+
+.gt-guide-content h3 a:hover {
+    color: var(--wow-blue);
+}
+
+.gt-guide-content p {
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+}
+
+/* ===== Guild Cards ===== */
+.guild-card {
+    background: rgba(15, 23, 42, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 30px 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.guild-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--wow-purple);
+    box-shadow: 0 15px 30px rgba(145, 70, 255, 0.2);
+}
+
+.guild-emblem {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.guild-emblem img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.guild-card h4 {
+    color: white;
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.guild-faction {
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.guild-faction.alliance {
+    background: rgba(0, 120, 255, 0.2);
+    color: var(--alliance-blue);
+    border: 1px solid var(--alliance-blue);
+}
+
+.guild-faction.horde {
+    background: rgba(196, 30, 58, 0.2);
+    color: var(--horde-red);
+    border: 1px solid var(--horde-red);
+}
+
+.guild-stats {
+    margin-top: 15px;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.9rem;
+}
+
+.guild-stats i {
+    color: var(--wow-blue);
+    margin-right: 5px;
+}
+
+/* ===== Feature Icons ===== */
+.gt-icon-list .gt-icon {
+    color: var(--wow-blue);
+    font-size: 1.5rem;
+}
+
+/* ===== Download Section ===== */
+.download-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.download-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+
+.download-step:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateX(10px);
+}
+
+.step-number {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--wow-blue), var(--wow-purple));
+    border-radius: 12px;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: white;
+    flex-shrink: 0;
+}
+
+.step-content h4 {
+    color: white;
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.step-content p {
+    color: rgba(255, 255, 255, 0.7);
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.download-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.download-btn {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    padding: 15px 25px;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.download-btn:hover {
+    background: var(--wow-blue);
+    border-color: var(--wow-blue);
+    color: white;
+    transform: translateY(-3px);
+}
+
+.download-btn i {
+    font-size: 2rem;
+}
+
+.download-btn .btn-text .small {
+    display: block;
+    font-size: 0.8rem;
+    opacity: 0.7;
+}
+
+.download-btn .btn-text .large {
+    display: block;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+/* ===== Pricing/Donation Enhancements ===== */
+.gt-pricing-box-items-2 .gt-icon {
+    color: var(--wow-gold);
+    font-size: 2.5rem;
+}
+
+.gt-pricing-list li i {
+    color: var(--wow-blue);
+    margin-right: 10px;
+}
+
+/* ===== News Cards ===== */
+.gt-news-box-items-2 .gt-thumb {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.gt-news-box-items-2 .gt-thumb img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.gt-news-box-items-2:hover .gt-thumb img {
+    transform: scale(1.1);
+}
+
+.gt-news-box-items-2 .gt-content {
+    padding: 20px 0;
+}
+
+.gt-news-box-items-2 .gt-content h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.gt-news-box-items-2 .gt-content h3 a {
+    color: white;
+}
+
+.gt-news-box-items-2 .gt-content h3 a:hover {
+    color: var(--wow-blue);
+}
+
+/* ===== Footer Enhancements ===== */
+.gt-footer-widget-items code {
+    background: rgba(0, 212, 255, 0.1);
+    color: var(--wow-blue);
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+/* ===== Responsive Adjustments ===== */
+@media (max-width: 768px) {
+    .realm-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .realm-details {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .realmlist-input {
+        flex-direction: column;
+    }
+
+    .download-buttons {
+        flex-direction: column;
+    }
+
+    .gt-stat-box {
+        margin-bottom: 20px;
+    }
+}
+
+/* ===== Scroll Animations ===== */
+.fade-in-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease;
+}
+
+.fade-in-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ===== Gold Accents ===== */
+.text-gold {
+    color: var(--wow-gold) !important;
+}
+
+.bg-gold {
+    background: var(--wow-gold) !important;
+}
+
+/* ===== Custom Scrollbar ===== */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--dark-bg);
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, var(--wow-blue), var(--wow-purple));
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--wow-purple);
+}

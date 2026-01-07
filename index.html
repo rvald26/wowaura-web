@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="author" content="WoWAura">
+        <meta name="description" content="WoWAura - Servidor Privado de World of Warcraft. Experimenta WotLK 3.3.5a Blizzlike.">
+        <title>WoWAura - Servidor Privado de World of Warcraft</title>
+        <link rel="shortcut icon" href="assets/img/favicon.svg">
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+        <link rel="stylesheet" href="assets/css/all.min.css">
+        <link rel="stylesheet" href="assets/css/animate.css">
+        <link rel="stylesheet" href="assets/css/magnific-popup.css">
+        <link rel="stylesheet" href="assets/css/meanmenu.css">
+        <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+        <link rel="stylesheet" href="assets/css/nice-select.css">
+        <link rel="stylesheet" href="assets/css/main.css">
+        <link rel="stylesheet" href="wowaura-custom.css">
+    </head>
+    <body>
+
+        <!-- Preloader Start -->
+        <div id="preloader" class="preloader">
+            <div class="animation-preloader">
+                <div class="spinner"></div>
+                <div class="txt-loading">
+                    <span data-text-preloader="W" class="letters-loading">W</span>
+                    <span data-text-preloader="O" class="letters-loading">O</span>
+                    <span data-text-preloader="W" class="letters-loading">W</span>
+                    <span data-text-preloader="A" class="letters-loading">A</span>
+                    <span data-text-preloader="U" class="letters-loading">U</span>
+                    <span data-text-preloader="R" class="letters-loading">R</span>
+                    <span data-text-preloader="A" class="letters-loading">A</span>
+                </div>
+                <p class="text-center"><span data-lang-es>Cargando</span><span data-lang-en>Loading</span></p>
+            </div>
+            <div class="loader">
+                <div class="row">
+                    <div class="col-3 loader-section section-left"><div class="bg"></div></div>
+                    <div class="col-3 loader-section section-left"><div class="bg"></div></div>
+                    <div class="col-3 loader-section section-right"><div class="bg"></div></div>
+                    <div class="col-3 loader-section section-right"><div class="bg"></div></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Back To Top -->
+        <button id="gt-back-top" class="gt-back-to-top show">
+            <i class="fa-regular fa-arrow-up"></i>
+        </button>
+
+        <!-- Mouse Cursor -->
+        <div class="mouseCursor cursor-outer"></div>
+        <div class="mouseCursor cursor-inner"></div>
+
+        <!-- Offcanvas Area Start -->
+        <div class="fix-area">
+            <div class="offcanvas__info">
+                <div class="offcanvas__wrapper">
+                    <div class="offcanvas__content">
+                        <div class="offcanvas__top mb-5 d-flex justify-content-between align-items-center">
+                            <div class="offcanvas__logo">
+                                <a href="index.html">
+                                    <img src="images/wowaura-play-wow-server-free.png" alt="WoWAura Logo" style="max-height: 60px;">
+                                </a>
+                            </div>
+                            <div class="offcanvas__close">
+                                <button><i class="fas fa-times"></i></button>
+                            </div>
+                        </div>
+                        <p class="text d-none d-xl-block">
+                            <span data-lang-es>WoWAura es una comunidad de servidor privado de World of Warcraft dedicada a ofrecer la mejor experiencia Blizzlike de WotLK 3.3.5a. ¡Únete a miles de jugadores en aventuras épicas!</span>
+                            <span data-lang-en>WoWAura is a World of Warcraft private server community dedicated to providing the best WotLK 3.3.5a Blizzlike experience. Join thousands of players in epic adventures!</span>
+                        </p>
+                        <div class="mobile-menu fix mb-3"></div>
+                        <div class="offcanvas__contact">
+                            <h4><span data-lang-es>Conéctate con Nosotros</span><span data-lang-en>Connect With Us</span></h4>
+                            <ul>
+                                <li class="d-flex align-items-center">
+                                    <div class="offcanvas__contact-icon">
+                                        <i class="fal fa-server"></i>
+                                    </div>
+                                    <div class="offcanvas__contact-text">
+                                        <a target="_blank" href="#">Realm: Aura (WotLK 3.3.5a)</a>
+                                    </div>
+                                </li>
+                                <li class="d-flex align-items-center">
+                                    <div class="offcanvas__contact-icon mr-15">
+                                        <i class="fal fa-envelope"></i>
+                                    </div>
+                                    <div class="offcanvas__contact-text">
+                                        <a href="mailto:support@wowaura.com">support@wowaura.com</a>
+                                    </div>
+                                </li>
+                                <li class="d-flex align-items-center">
+                                    <div class="offcanvas__contact-icon mr-15">
+                                        <i class="fab fa-discord"></i>
+                                    </div>
+                                    <div class="offcanvas__contact-text">
+                                        <a target="_blank" href="#"><span data-lang-es>Únete a nuestro Discord</span><span data-lang-en>Join our Discord</span></a>
+                                    </div>
+                                </li>
+                            </ul>
+                            <div class="social-icon d-flex align-items-center">
+                                <a href="https://www.facebook.com/WoWAura/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-discord"></i></a>
+                                <a href="https://www.youtube.com/user/WowAuraUxia" target="_blank"><i class="fab fa-youtube"></i></a>
+                                <a href="https://twitter.com/WoWAura" target="_blank"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="offcanvas__overlay"></div>
+
+        <!-- Header Section Start -->
+        <header id="header-sticky" class="header-1 header-2">
+            <div class="container-fluid">
+                <div class="mega-menu-wrapper">
+                    <div class="header-main">
+                        <div class="logo">
+                            <a href="index.html" class="header-logo">
+                                <img src="images/wowaura-play-wow-server-free.png" alt="WoWAura" style="max-height: 50px;">
+                            </a>
+                        </div>
+                        <div class="header-right d-flex justify-content-end align-items-center mt-0">
+                            <div class="mean__menu-wrapper">
+                                <div class="main-menu">
+                                    <nav id="mobile-menu">
+                                        <ul>
+                                            <li class="active">
+                                                <a href="#home"><span data-lang-es>Inicio</span><span data-lang-en>Home</span></a>
+                                            </li>
+                                            <li class="has-dropdown">
+                                                <a href="#community"><span data-lang-es>Comunidad</span><span data-lang-en>Community</span></a>
+                                                <ul class="submenu">
+                                                    <li><a href="http://www.wowaura.com/v2/foros/" target="_blank"><i class="fas fa-comments me-2"></i><span data-lang-es>Foros</span><span data-lang-en>Forums</span></a></li>
+                                                    <li><a href="http://www.wowaura.com/v2/foros/" target="_blank"><i class="fas fa-calendar me-2"></i><span data-lang-es>Eventos</span><span data-lang-en>Events</span></a></li>
+                                                    <li><a href="http://www.wowaura.com/v2/foros/" target="_blank"><i class="fas fa-newspaper me-2"></i><span data-lang-es>Noticias</span><span data-lang-en>News</span></a></li>
+                                                    <li><a href="https://www.wowaura.com/v2/foros/index.php/topic,46870.0.html" target="_blank"><i class="fas fa-history me-2"></i><span data-lang-es>Cambios</span><span data-lang-en>Changelog</span></a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="has-dropdown">
+                                                <a href="#guides"><span data-lang-es>Guías</span><span data-lang-en>Guides</span></a>
+                                                <ul class="submenu">
+                                                    <li><a href="#"><i class="fas fa-shield-alt me-2"></i><span data-lang-es>Guías de Clases</span><span data-lang-en>Class Guides</span></a></li>
+                                                    <li><a href="#"><i class="fas fa-trophy me-2"></i><span data-lang-es>Logros</span><span data-lang-en>Achievements</span></a></li>
+                                                    <li><a href="#"><i class="fas fa-hammer me-2"></i><span data-lang-es>Profesiones</span><span data-lang-en>Professions</span></a></li>
+                                                    <li><a href="#"><i class="fas fa-star me-2"></i><span data-lang-es>Reputación</span><span data-lang-en>Reputation</span></a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="has-dropdown">
+                                                <a href="#pvp">PVP</a>
+                                                <ul class="submenu">
+                                                    <li><a href="#"><i class="fas fa-users me-2"></i><span data-lang-es>Buscar Equipo</span><span data-lang-en>Team Search</span></a></li>
+                                                    <li><a href="#"><i class="fas fa-search me-2"></i><span data-lang-es>Buscar Jugador</span><span data-lang-en>Player Search</span></a></li>
+                                                    <li><a href="#"><i class="fas fa-calculator me-2"></i><span data-lang-es>Calculadora Arena</span><span data-lang-en>Arena Calculator</span></a></li>
+                                                    <li><a href="#"><i class="fas fa-medal me-2"></i><span data-lang-es>Rankings</span><span data-lang-en>Rankings</span></a></li>
+                                                </ul>
+                                            </li>
+                                            <li>
+                                                <a href="#download"><span data-lang-es>Descargar</span><span data-lang-en>Download</span></a>
+                                            </li>
+                                            <li>
+                                                <a href="#donate" class="donate-link"><span data-lang-es>Donar</span><span data-lang-en>Donate</span></a>
+                                            </li>
+                                        </ul>
+                                    </nav>
+                                </div>
+                            </div>
+                            <div class="language-switcher">
+                                <button class="lang-btn active" data-lang="es">ES</button>
+                                <button class="lang-btn" data-lang="en">EN</button>
+                            </div>
+                            <div class="header-button">
+                                <a href="http://wow.wowaura.com/" target="_blank" class="gt-theme-btn gt-style-border me-2">
+                                    <span data-lang-es>Iniciar Sesión</span>
+                                    <span data-lang-en>Login</span>
+                                </a>
+                                <a href="http://wow.wowaura.com/unirte.php" target="_blank" class="gt-theme-btn">
+                                    <span data-lang-es>Registrarse</span>
+                                    <span data-lang-en>Register</span>
+                                </a>
+                            </div>
+                            <div class="header__hamburger d-xl-block my-auto">
+                                <div class="sidebar__toggle">
+                                    <i class="fas fa-bars"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Search Popup -->
+        <div class="search-popup">
+            <div class="search-popup__overlay search-toggler"></div>
+            <div class="search-popup__content">
+                <form role="search" method="get" class="search-popup__form" action="#">
+                    <input type="text" id="search" name="search" data-placeholder-es="Buscar guías, jugadores, hermandades..." data-placeholder-en="Search guides, players, guilds..." placeholder="Buscar guías, jugadores, hermandades...">
+                    <button type="submit" aria-label="search submit" class="search-btn">
+                        <span><i class="fa-regular fa-magnifying-glass"></i></span>
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <div id="smooth-wrapper">
+            <div id="smooth-content">
+
+                <!-- Hero Section -->
+                <section id="home" class="gt-hero-section-2 parallaxie gt-hero-2">
+                    <!-- Animated Particles -->
+                    <div class="hero-particles"></div>
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-xl-10 col-lg-12">
+                                <div class="gt-hero-content text-center">
+                                    <div class="hero-logo-wrapper wow fadeInDown" data-wow-delay=".1s">
+                                        <img src="images/wowaura-play-wow-server-free.png" alt="WoWAura" class="hero-logo">
+                                    </div>
+                                    <h6 class="subtitle tz-sub-tilte tz-sub-anim text-uppercase tx-subTitle">WRATH OF THE LICH KING 3.3.5a</h6>
+                                    <h1 class="tx-title sec_title tz-itm-title tz-itm-anim">
+                                        <span data-lang-es>Bienvenido a WoWAura</span>
+                                        <span data-lang-en>Welcome to WoWAura</span>
+                                    </h1>
+                                    <p class="wow fadeInUp hero-description" data-wow-delay=".3s">
+                                        <span data-lang-es>Vive la legendaria aventura de World of Warcraft en nuestro servidor privado Blizzlike. ¡Únete a miles de jugadores en batallas épicas, mazmorras y raids!</span>
+                                        <span data-lang-en>Experience the legendary World of Warcraft adventure on our Blizzlike private server. Join thousands of players in epic battles, dungeons, and raids!</span>
+                                    </p>
+                                    <div class="gt-hero-button wow fadeInUp" data-wow-delay=".5s">
+                                        <a href="#download" class="gt-theme-btn">
+                                            <i class="fas fa-download me-2"></i>
+                                            <span data-lang-es>Jugar Gratis</span>
+                                            <span data-lang-en>Start Playing Free</span>
+                                        </a>
+                                        <a href="#realm" class="gt-theme-btn gt-style-border">
+                                            <i class="fas fa-server me-2"></i>
+                                            <span data-lang-es>Estado del Servidor</span>
+                                            <span data-lang-en>Server Status</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Server Stats Section -->
+                <div class="gt-brand-section section-padding fix">
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-3 col-md-6 col-sm-6">
+                                <div class="gt-stat-box text-center">
+                                    <div class="gt-stat-icon">
+                                        <i class="fas fa-users"></i>
+                                    </div>
+                                    <h2 class="counter">5000</h2>
+                                    <p><span data-lang-es>Jugadores Activos</span><span data-lang-en>Active Players</span></p>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-6 col-sm-6">
+                                <div class="gt-stat-box text-center">
+                                    <div class="gt-stat-icon">
+                                        <i class="fas fa-shield-alt"></i>
+                                    </div>
+                                    <h2 class="counter">150</h2>
+                                    <p><span data-lang-es>Hermandades Activas</span><span data-lang-en>Active Guilds</span></p>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-6 col-sm-6">
+                                <div class="gt-stat-box text-center">
+                                    <div class="gt-stat-icon">
+                                        <i class="fas fa-server"></i>
+                                    </div>
+                                    <h2>99.9%</h2>
+                                    <p><span data-lang-es>Tiempo Activo</span><span data-lang-en>Server Uptime</span></p>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-6 col-sm-6">
+                                <div class="gt-stat-box text-center">
+                                    <div class="gt-stat-icon">
+                                        <i class="fas fa-headset"></i>
+                                    </div>
+                                    <h2>24/7</h2>
+                                    <p><span data-lang-es>Soporte</span><span data-lang-en>Support</span></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Realm Connection Section -->
+                <section id="realm" class="gt-popular-game-section section-padding pt-0">
+                    <div class="bg-shape">
+                        <img src="assets/img/home-2/popular-game/bg-shape.png" alt="img">
+                    </div>
+                    <div class="container">
+                        <div class="gt-section-title-2 text-center">
+                            <h6 class="subtitle tz-sub-tilte tz-sub-anim text-uppercase tx-subTitle">
+                                <span data-lang-es>Conectar al Servidor</span>
+                                <span data-lang-en>Connect to Server</span>
+                            </h6>
+                            <h2 class="tx-title sec_title tz-itm-title tz-itm-anim">
+                                Realm Aura
+                            </h2>
+                        </div>
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="realm-connection-box">
+                                    <div class="realm-header">
+                                        <div class="realm-icon">
+                                            <i class="fas fa-globe-europe"></i>
+                                        </div>
+                                        <div class="realm-info">
+                                            <h3>Aura <span class="realm-tag">PvP</span></h3>
+                                            <div class="realm-status online">
+                                                <span class="status-dot"></span>
+                                                <span data-lang-es>En línea - 2,847 Jugadores</span>
+                                                <span data-lang-en>Online - 2,847 Players</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="realm-details">
+                                        <div class="realm-detail-item">
+                                            <span class="label"><span data-lang-es>Expansión</span><span data-lang-en>Expansion</span></span>
+                                            <span class="value">WotLK 3.3.5a</span>
+                                        </div>
+                                        <div class="realm-detail-item">
+                                            <span class="label"><span data-lang-es>Tasas</span><span data-lang-en>Rates</span></span>
+                                            <span class="value">x1 Blizzlike</span>
+                                        </div>
+                                        <div class="realm-detail-item">
+                                            <span class="label"><span data-lang-es>Tipo</span><span data-lang-en>Type</span></span>
+                                            <span class="value"><span data-lang-es>Servidor PvP</span><span data-lang-en>PvP Server</span></span>
+                                        </div>
+                                    </div>
+                                    <div class="realm-connect-box">
+                                        <label>Realmlist</label>
+                                        <div class="realmlist-input">
+                                            <code id="realmlist">set realmlist wow.wowaura.com:3200</code>
+                                            <button class="copy-btn" onclick="copyRealmlist()">
+                                                <i class="fas fa-copy"></i>
+                                                <span data-lang-es>Copiar</span>
+                                                <span data-lang-en>Copy</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <a href="#download" class="gt-theme-btn w-100 text-center mt-4">
+                                        <i class="fas fa-play me-2"></i>
+                                        <span data-lang-es>Conectar Ahora</span>
+                                        <span data-lang-en>Connect Now</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Guides Section -->
+                <section id="guides" class="gt-trending-match section-padding">
+                    <div class="gt-left-shape">
+                        <img src="assets/img/home-2/match/left-shape.png" alt="img">
+                    </div>
+                    <div class="container">
+                        <div class="gt-section-title-area">
+                            <div class="gt-section-title-2 mb-0">
+                                <h6 class="subtitle tz-sub-tilte tz-sub-anim text-uppercase tx-subTitle">
+                                    <span data-lang-es>Domina el Juego</span>
+                                    <span data-lang-en>Master the Game</span>
+                                </h6>
+                                <h2 class="tx-title sec_title tz-itm-title tz-itm-anim">
+                                    <span data-lang-es>Guías Populares</span>
+                                    <span data-lang-en>Popular Guides</span>
+                                </h2>
+                            </div>
+                            <ul class="nav">
+                                <li class="nav-item wow fadeInUp" data-wow-delay=".2s">
+                                    <a href="#all-guides" data-bs-toggle="tab" class="nav-link active">
+                                        <span data-lang-es>Todas</span><span data-lang-en>All Guides</span>
+                                    </a>
+                                </li>
+                                <li class="nav-item wow fadeInUp" data-wow-delay=".4s">
+                                    <a href="#class-guides" data-bs-toggle="tab" class="nav-link">
+                                        <span data-lang-es>Clases</span><span data-lang-en>Classes</span>
+                                    </a>
+                                </li>
+                                <li class="nav-item wow fadeInUp" data-wow-delay=".6s">
+                                    <a href="#profession-guides" data-bs-toggle="tab" class="nav-link">
+                                        <span data-lang-es>Profesiones</span><span data-lang-en>Professions</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="tab-content">
+                            <div id="all-guides" class="tab-pane fade show active">
+                                <div class="row g-4">
+                                    <div class="col-lg-6 col-md-6">
+                                        <div class="gt-guide-card">
+                                            <div class="gt-guide-image">
+                                                <img src="images/43-1.jpg" alt="Class Guides">
+                                            </div>
+                                            <div class="gt-guide-content">
+                                                <span class="guide-category"><span data-lang-es>Clases</span><span data-lang-en>Classes</span></span>
+                                                <h3><a href="#"><span data-lang-es>Guías de Clases</span><span data-lang-en>Class Guides</span></a></h3>
+                                                <p><span data-lang-es>Domina tu clase con builds detallados, rotaciones y recomendaciones de equipo para todas las especializaciones.</span><span data-lang-en>Master your class with detailed builds, rotations, and gear recommendations for all specs.</span></p>
+                                                <a href="#" class="gt-theme-btn gt-style-border">
+                                                    <span data-lang-es>Leer Guía</span><span data-lang-en>Read Guide</span> <i class="fas fa-arrow-right ms-2"></i>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 col-md-6">
+                                        <div class="gt-guide-card">
+                                            <div class="gt-guide-image">
+                                                <img src="images/8-scaled-e1601269561757.jpg" alt="Achievement Guides">
+                                            </div>
+                                            <div class="gt-guide-content">
+                                                <span class="guide-category"><span data-lang-es>Logros</span><span data-lang-en>Achievements</span></span>
+                                                <h3><a href="#"><span data-lang-es>Guías de Logros</span><span data-lang-en>Achievement Guides</span></a></h3>
+                                                <p><span data-lang-es>Guías completas para desbloquear todos los logros y títulos del juego.</span><span data-lang-en>Complete guides to unlock every achievement and title in the game.</span></p>
+                                                <a href="#" class="gt-theme-btn gt-style-border">
+                                                    <span data-lang-es>Leer Guía</span><span data-lang-en>Read Guide</span> <i class="fas fa-arrow-right ms-2"></i>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 col-md-6">
+                                        <div class="gt-guide-card">
+                                            <div class="gt-guide-image">
+                                                <img src="images/50-e1601269646882.jpg" alt="Profession Guides">
+                                            </div>
+                                            <div class="gt-guide-content">
+                                                <span class="guide-category"><span data-lang-es>Profesiones</span><span data-lang-en>Professions</span></span>
+                                                <h3><a href="#"><span data-lang-es>Guías de Profesiones</span><span data-lang-en>Profession Guides</span></a></h3>
+                                                <p><span data-lang-es>Sube tus profesiones eficientemente y crea los mejores objetos del juego.</span><span data-lang-en>Level up your professions efficiently and craft the best items in the game.</span></p>
+                                                <a href="#" class="gt-theme-btn gt-style-border">
+                                                    <span data-lang-es>Leer Guía</span><span data-lang-en>Read Guide</span> <i class="fas fa-arrow-right ms-2"></i>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 col-md-6">
+                                        <div class="gt-guide-card">
+                                            <div class="gt-guide-image">
+                                                <img src="images/80-e1601269729919.jpg" alt="Reputation Guides">
+                                            </div>
+                                            <div class="gt-guide-content">
+                                                <span class="guide-category"><span data-lang-es>Reputación</span><span data-lang-en>Reputation</span></span>
+                                                <h3><a href="#"><span data-lang-es>Guías de Reputación</span><span data-lang-en>Reputation Guides</span></a></h3>
+                                                <p><span data-lang-es>Las rutas más rápidas para llegar a Exaltado con todas las facciones y sus recompensas exclusivas.</span><span data-lang-en>Fastest routes to exalted with all factions and their exclusive rewards.</span></p>
+                                                <a href="#" class="gt-theme-btn gt-style-border">
+                                                    <span data-lang-es>Leer Guía</span><span data-lang-en>Read Guide</span> <i class="fas fa-arrow-right ms-2"></i>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="class-guides" class="tab-pane fade">
+                                <div class="row g-4">
+                                    <div class="col-lg-6 col-md-6">
+                                        <div class="gt-guide-card">
+                                            <div class="gt-guide-image">
+                                                <img src="images/43-1.jpg" alt="Class Guides">
+                                            </div>
+                                            <div class="gt-guide-content">
+                                                <span class="guide-category"><span data-lang-es>Clases</span><span data-lang-en>Classes</span></span>
+                                                <h3><a href="#"><span data-lang-es>Guía de Caballero de la Muerte</span><span data-lang-en>Death Knight Guide</span></a></h3>
+                                                <p><span data-lang-es>Guía completa de DK cubriendo Sangre, Escarcha y Profano.</span><span data-lang-en>Complete DK guide covering Blood, Frost, and Unholy specs.</span></p>
+                                                <a href="#" class="gt-theme-btn gt-style-border">
+                                                    <span data-lang-es>Leer Guía</span><span data-lang-en>Read Guide</span> <i class="fas fa-arrow-right ms-2"></i>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 col-md-6">
+                                        <div class="gt-guide-card">
+                                            <div class="gt-guide-image">
+                                                <img src="images/43-1.jpg" alt="Class Guides">
+                                            </div>
+                                            <div class="gt-guide-content">
+                                                <span class="guide-category"><span data-lang-es>Clases</span><span data-lang-en>Classes</span></span>
+                                                <h3><a href="#"><span data-lang-es>Guía de Paladín</span><span data-lang-en>Paladin Guide</span></a></h3>
+                                                <p><span data-lang-es>Guías de Paladín Sagrado, Protección y Reprensión.</span><span data-lang-en>Holy, Protection, and Retribution paladin guides.</span></p>
+                                                <a href="#" class="gt-theme-btn gt-style-border">
+                                                    <span data-lang-es>Leer Guía</span><span data-lang-en>Read Guide</span> <i class="fas fa-arrow-right ms-2"></i>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="profession-guides" class="tab-pane fade">
+                                <div class="row g-4">
+                                    <div class="col-lg-6 col-md-6">
+                                        <div class="gt-guide-card">
+                                            <div class="gt-guide-image">
+                                                <img src="images/50-e1601269646882.jpg" alt="Profession Guides">
+                                            </div>
+                                            <div class="gt-guide-content">
+                                                <span class="guide-category"><span data-lang-es>Profesiones</span><span data-lang-en>Professions</span></span>
+                                                <h3><a href="#"><span data-lang-es>Herrería 1-450</span><span data-lang-en>Blacksmithing 1-450</span></a></h3>
+                                                <p><span data-lang-es>Guía rápida de subida de Herrería.</span><span data-lang-en>Fast leveling guide for Blacksmithing profession.</span></p>
+                                                <a href="#" class="gt-theme-btn gt-style-border">
+                                                    <span data-lang-es>Leer Guía</span><span data-lang-en>Read Guide</span> <i class="fas fa-arrow-right ms-2"></i>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Top Guilds Section -->
+                <section class="gt-team-section-2 fix section-padding">
+                    <div class="container">
+                        <div class="gt-section-title-2 text-center">
+                            <h6 class="subtitle tz-sub-tilte tz-sub-anim text-uppercase tx-subTitle">
+                                <span data-lang-es>Campeones de la Comunidad</span>
+                                <span data-lang-en>Community Champions</span>
+                            </h6>
+                            <h2 class="tx-title sec_title tz-itm-title tz-itm-anim">
+                                <span data-lang-es>Mejores Hermandades</span>
+                                <span data-lang-en>Top Guilds</span>
+                            </h2>
+                        </div>
+                    </div>
+                    <div class="container">
+                        <div class="row g-4 justify-content-center">
+                            <div class="col-lg-3 col-md-4 col-sm-6">
+                                <div class="guild-card">
+                                    <div class="guild-emblem">
+                                        <img src="images/Sleeping-forest.png" alt="Sleeping Forest">
+                                    </div>
+                                    <h4>Sleeping Forest</h4>
+                                    <span class="guild-faction alliance">Alliance</span>
+                                    <div class="guild-stats">
+                                        <span><i class="fas fa-users"></i> 85 <span data-lang-es>Miembros</span><span data-lang-en>Members</span></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-4 col-sm-6">
+                                <div class="guild-card">
+                                    <div class="guild-emblem">
+                                        <img src="images/the-iron-throne.png" alt="The Iron Throne">
+                                    </div>
+                                    <h4>The Iron Throne</h4>
+                                    <span class="guild-faction horde">Horde</span>
+                                    <div class="guild-stats">
+                                        <span><i class="fas fa-users"></i> 120 <span data-lang-es>Miembros</span><span data-lang-en>Members</span></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-4 col-sm-6">
+                                <div class="guild-card">
+                                    <div class="guild-emblem">
+                                        <img src="images/la-libertad.png" alt="La Libertad">
+                                    </div>
+                                    <h4>La Libertad</h4>
+                                    <span class="guild-faction alliance">Alliance</span>
+                                    <div class="guild-stats">
+                                        <span><i class="fas fa-users"></i> 92 <span data-lang-es>Miembros</span><span data-lang-en>Members</span></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-4 col-sm-6">
+                                <div class="guild-card">
+                                    <div class="guild-emblem">
+                                        <img src="images/inmortal-hordes-2.png" alt="Inmortal Hordes">
+                                    </div>
+                                    <h4>Inmortal Hordes</h4>
+                                    <span class="guild-faction horde">Horde</span>
+                                    <div class="guild-stats">
+                                        <span><i class="fas fa-users"></i> 78 <span data-lang-es>Miembros</span><span data-lang-en>Members</span></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-4 col-sm-6">
+                                <div class="guild-card">
+                                    <div class="guild-emblem">
+                                        <img src="images/Pacto-de-honor.png" alt="Pacto de Honor">
+                                    </div>
+                                    <h4>Pacto de Honor</h4>
+                                    <span class="guild-faction alliance">Alliance</span>
+                                    <div class="guild-stats">
+                                        <span><i class="fas fa-users"></i> 65 <span data-lang-es>Miembros</span><span data-lang-en>Members</span></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-4 col-sm-6">
+                                <div class="guild-card">
+                                    <div class="guild-emblem">
+                                        <img src="images/legends-of-the-world-1.png" alt="Legends of the World">
+                                    </div>
+                                    <h4>Legends of the World</h4>
+                                    <span class="guild-faction horde">Horde</span>
+                                    <div class="guild-stats">
+                                        <span><i class="fas fa-users"></i> 54 <span data-lang-es>Miembros</span><span data-lang-en>Members</span></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-4 col-sm-6">
+                                <div class="guild-card">
+                                    <div class="guild-emblem">
+                                        <img src="images/Warriors-of-the-world.png" alt="Warriors of the World">
+                                    </div>
+                                    <h4>Warriors of the World</h4>
+                                    <span class="guild-faction alliance">Alliance</span>
+                                    <div class="guild-stats">
+                                        <span><i class="fas fa-users"></i> 47 <span data-lang-es>Miembros</span><span data-lang-en>Members</span></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-4 col-sm-6">
+                                <div class="guild-card">
+                                    <div class="guild-emblem">
+                                        <img src="images/cruzada-escarlata-2.png" alt="Cruzada Escarlata">
+                                    </div>
+                                    <h4>Cruzada Escarlata</h4>
+                                    <span class="guild-faction horde">Horde</span>
+                                    <div class="guild-stats">
+                                        <span><i class="fas fa-users"></i> 63 <span data-lang-es>Miembros</span><span data-lang-en>Members</span></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Features Section -->
+                <section class="gt-gaming-feature-section fix section-padding">
+                    <div class="container">
+                        <div class="gt-gaming-feature-wrapper">
+                            <div class="row g-4">
+                                <div class="col-lg-6">
+                                    <div class="gt-gaming-left-item">
+                                        <div class="gt-gaming-feature-image wow img-custom-anim-top" data-wow-duration="1.3s" data-wow-delay="0.3s">
+                                            <img src="images/62-scaled.jpg" alt="WoW Gameplay">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="gt-gaming-feature-content">
+                                        <div class="gt-section-title-2 mb-0">
+                                            <h6 class="subtitle tz-sub-tilte tz-sub-anim text-uppercase tx-subTitle"><span data-lang-es>¿Por Qué Elegir WoWAura?</span><span data-lang-en>Why Choose WoWAura?</span></h6>
+                                            <h2 class="tx-title sec_title tz-itm-title tz-itm-anim">
+                                                <span data-lang-es>La Experiencia WotLK Definitiva</span>
+                                                <span data-lang-en>The Ultimate WotLK Experience</span>
+                                            </h2>
+                                        </div>
+                                        <p class="gt-gaming-text">
+                                            <span data-lang-es>WoWAura ofrece una experiencia auténtica Blizzlike de WotLK 3.3.5a con contenido cuidadosamente scripteado, mecánicas balanceadas y una comunidad apasionada. Nuestro equipo dedicado garantiza la más alta calidad de juego.</span>
+                                            <span data-lang-en>WoWAura offers an authentic Blizzlike WotLK 3.3.5a experience with carefully scripted content, balanced mechanics, and a passionate community. Our dedicated team ensures the highest quality gameplay.</span>
+                                        </p>
+                                        <ul class="gt-icon-list">
+                                            <li>
+                                                <div class="gt-icon">
+                                                    <i class="fas fa-check-circle"></i>
+                                                </div>
+                                                <div class="gt-content">
+                                                    <h4><span data-lang-es>Scripting Blizzlike</span><span data-lang-en>Blizzlike Scripting</span></h4>
+                                                    <span><span data-lang-es>Todas las raids y mazmorras scripteadas a la perfección, desde Naxxramas hasta ICC.</span><span data-lang-en>All raids and dungeons scripted to perfection, from Naxxramas to ICC.</span></span>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="gt-icon">
+                                                    <i class="fas fa-check-circle"></i>
+                                                </div>
+                                                <div class="gt-content">
+                                                    <h4><span data-lang-es>Comunidad Activa</span><span data-lang-en>Active Community</span></h4>
+                                                    <span><span data-lang-es>Miles de jugadores, eventos regulares y una comunidad comprometida.</span><span data-lang-en>Thousands of players, regular events, and an engaged community.</span></span>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="gt-icon">
+                                                    <i class="fas fa-check-circle"></i>
+                                                </div>
+                                                <div class="gt-content">
+                                                    <h4><span data-lang-es>99.9% Tiempo Activo</span><span data-lang-en>99.9% Uptime</span></h4>
+                                                    <span><span data-lang-es>Servidores estables con protección DDoS para juego ininterrumpido.</span><span data-lang-en>Stable servers with DDoS protection for uninterrupted gameplay.</span></span>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                        <a href="#download" class="gt-theme-btn gt-style-border">
+                                            <span data-lang-es>Empieza a Jugar Ahora</span>
+                                            <span data-lang-en>Start Playing Now</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Donation Section -->
+                <section id="donate" class="gt-pricing-section-2 section-padding parallaxie fix bg-cover">
+                    <div class="container">
+                        <div class="gt-pricing-wrapper">
+                            <div class="row g-4 align-items-center">
+                                <div class="col-xl-4 col-lg-12 col-md-12">
+                                    <div class="gt-pricing-content">
+                                        <div class="gt-section-title-2 mb-0">
+                                            <h6 class="subtitle tz-sub-tilte tz-sub-anim text-uppercase tx-subTitle"><span data-lang-es>Apoya el Servidor</span><span data-lang-en>Support the Server</span></h6>
+                                            <h2 class="tx-title sec_title tz-itm-title tz-itm-anim">
+                                                <span data-lang-es>Paquetes de Donación</span>
+                                                <span data-lang-en>Donation Packages</span>
+                                            </h2>
+                                        </div>
+                                        <p class="gt-pricing-text wow fadeInUp" data-wow-delay=".5s">
+                                            <span data-lang-es>Apoya a WoWAura y ayúdanos a mantener los servidores funcionando. Las donaciones ayudan a cubrir los costos de hosting y desarrollo. ¡Todos los paquetes incluyen recompensas cosméticas exclusivas!</span>
+                                            <span data-lang-en>Support WoWAura and help us keep the servers running. Donations help cover hosting costs and development. All packages include exclusive cosmetic rewards!</span>
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="col-xl-8">
+                                    <div class="row">
+                                        <div class="col-xl-6 col-lg-6 col-md-6">
+                                            <div class="gt-pricing-box-items-2" style="background-image: url('assets/img/home-2/pricing-item-bg.png');">
+                                                <span class="gt-price-tag"><span data-lang-es>Aventurero</span><span data-lang-en>Adventurer</span></span>
+                                                <div class="gt-pricing-header">
+                                                    <div class="gt-icon">
+                                                        <i class="fas fa-gem"></i>
+                                                    </div>
+                                                    <h2>$10</h2>
+                                                    <p><span data-lang-es>Perfecto para quienes quieren apoyar al servidor casualmente.</span><span data-lang-en>Perfect for casual supporters who want to help the server.</span></p>
+                                                </div>
+                                                <ul class="gt-pricing-list">
+                                                    <li><i class="fas fa-check"></i> <span data-lang-es>500 Puntos de Donación</span><span data-lang-en>500 Donation Points</span></li>
+                                                    <li><i class="fas fa-check"></i> <span data-lang-es>Título Exclusivo</span><span data-lang-en>Exclusive Title</span></li>
+                                                    <li><i class="fas fa-check"></i> <span data-lang-es>Tabardo Cosmético</span><span data-lang-en>Cosmetic Tabard</span></li>
+                                                    <li><i class="fas fa-check"></i> <span data-lang-es>Insignia de Foro</span><span data-lang-en>Forum Badge</span></li>
+                                                </ul>
+                                                <div class="gt-pricing-btn">
+                                                    <a href="#" class="gt-theme-btn w-100">
+                                                        <span data-lang-es>Donar Ahora</span><span data-lang-en>Donate Now</span> <i class="fa-solid fa-arrow-right ms-2"></i>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-xl-6 col-lg-6 col-md-6">
+                                            <div class="gt-pricing-box-items-2" style="background-image: url('assets/img/home-2/pricing-item-bg.png');">
+                                                <span class="gt-price-tag gt-bg-white"><span data-lang-es>Campeón</span><span data-lang-en>Champion</span></span>
+                                                <div class="gt-pricing-header">
+                                                    <div class="gt-icon">
+                                                        <i class="fas fa-crown"></i>
+                                                    </div>
+                                                    <h2>$25</h2>
+                                                    <p><span data-lang-es>Para los seguidores dedicados que aman WoWAura.</span><span data-lang-en>For dedicated supporters who love WoWAura.</span></p>
+                                                </div>
+                                                <ul class="gt-pricing-list">
+                                                    <li><i class="fas fa-check"></i> <span data-lang-es>1500 Puntos de Donación</span><span data-lang-en>1500 Donation Points</span></li>
+                                                    <li><i class="fas fa-check"></i> <span data-lang-es>Montura Exclusiva</span><span data-lang-en>Exclusive Mount</span></li>
+                                                    <li><i class="fas fa-check"></i> <span data-lang-es>Título de Campeón</span><span data-lang-en>Champion Title</span></li>
+                                                    <li><i class="fas fa-check"></i> <span data-lang-es>Soporte Prioritario</span><span data-lang-en>Priority Support</span></li>
+                                                    <li><i class="fas fa-check"></i> <span data-lang-es>Mascota Exclusiva</span><span data-lang-en>Exclusive Pet</span></li>
+                                                </ul>
+                                                <div class="gt-pricing-btn">
+                                                    <a href="#" class="gt-theme-btn w-100">
+                                                        <span data-lang-es>Donar Ahora</span><span data-lang-en>Donate Now</span> <i class="fa-solid fa-arrow-right ms-2"></i>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Download Section -->
+                <section id="download" class="gt-cta-download-app-section pb-0 fix section-padding bg-cover">
+                    <div class="gt-x-shape">
+                        <img src="assets/img/home-2/cta/a-shape.svg" alt="shape">
+                    </div>
+                    <div class="container">
+                        <div class="gt-cta-download-app-wrapper">
+                            <div class="row g-4 justify-content-between">
+                                <div class="col-xl-6 col-lg-6 order-2 order-xl-1">
+                                    <div class="download-steps">
+                                        <div class="download-step">
+                                            <div class="step-number">1</div>
+                                            <div class="step-content">
+                                                <h4><span data-lang-es>Descargar Cliente</span><span data-lang-en>Download Client</span></h4>
+                                                <p><span data-lang-es>Obtén el cliente de WoW 3.3.5a para tu plataforma</span><span data-lang-en>Get the WoW 3.3.5a client for your platform</span></p>
+                                            </div>
+                                        </div>
+                                        <div class="download-step">
+                                            <div class="step-number">2</div>
+                                            <div class="step-content">
+                                                <h4><span data-lang-es>Crear Cuenta</span><span data-lang-en>Create Account</span></h4>
+                                                <p><span data-lang-es>Registra tu cuenta gratuita en nuestra web</span><span data-lang-en>Register your free account on our website</span></p>
+                                            </div>
+                                        </div>
+                                        <div class="download-step">
+                                            <div class="step-number">3</div>
+                                            <div class="step-content">
+                                                <h4><span data-lang-es>Configurar Realmlist</span><span data-lang-en>Set Realmlist</span></h4>
+                                                <p><span data-lang-es>Actualiza tu archivo realmlist.wtf</span><span data-lang-en>Update your realmlist.wtf file</span></p>
+                                            </div>
+                                        </div>
+                                        <div class="download-step">
+                                            <div class="step-number">4</div>
+                                            <div class="step-content">
+                                                <h4><span data-lang-es>¡A Jugar!</span><span data-lang-en>Play!</span></h4>
+                                                <p><span data-lang-es>Inicia el juego y comienza tu aventura</span><span data-lang-en>Launch the game and start your adventure</span></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-xl-5 col-lg-6 order-1 order-xl-2">
+                                    <div class="gt-cta-content">
+                                        <div class="gt-section-title-2 mb-0">
+                                            <h6 class="subtitle tz-sub-tilte tz-sub-anim text-uppercase tx-subTitle"><span data-lang-es>Empezar</span><span data-lang-en>Get Started</span></h6>
+                                            <h2 class="tx-title sec_title tz-itm-title tz-itm-anim">
+                                                <span data-lang-es>Descargar y Jugar</span>
+                                                <span data-lang-en>Download & Play</span>
+                                            </h2>
+                                        </div>
+                                        <p class="gt-cta-text wow fadeInUp" data-wow-delay=".5s">
+                                            <span data-lang-es>Descarga el cliente del juego y comienza tu aventura en Azeroth hoy. Elige tu plataforma abajo para empezar.</span>
+                                            <span data-lang-en>Download the game client and start your adventure in Azeroth today. Choose your platform below to get started.</span>
+                                        </p>
+                                        <div class="download-buttons">
+                                            <a href="http://www.wowaura.com/v2/foros/index.php?topic=45729.0" target="_blank" class="download-btn">
+                                                <i class="fab fa-windows"></i>
+                                                <div class="btn-text">
+                                                    <span class="small"><span data-lang-es>Descargar para</span><span data-lang-en>Download for</span></span>
+                                                    <span class="large">Windows</span>
+                                                </div>
+                                            </a>
+                                            <a href="http://www.wowaura.com/v2/foros/index.php?topic=45729.0" target="_blank" class="download-btn">
+                                                <i class="fab fa-apple"></i>
+                                                <div class="btn-text">
+                                                    <span class="small"><span data-lang-es>Descargar para</span><span data-lang-en>Download for</span></span>
+                                                    <span class="large">macOS</span>
+                                                </div>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- News Section -->
+                <section class="gt-news-section-2 fix section-padding">
+                    <div class="container">
+                        <div class="gt-section-title-area">
+                            <div class="gt-section-title">
+                                <h6 class="subtitle tz-sub-tilte tz-sub-anim text-uppercase tx-subTitle"><span data-lang-es>Mantente Informado</span><span data-lang-en>Stay Updated</span></h6>
+                                <h2 class="tx-title sec_title tz-itm-title tz-itm-anim">
+                                    <span data-lang-es>Últimas Noticias</span>
+                                    <span data-lang-en>Latest News</span>
+                                </h2>
+                            </div>
+                            <a href="http://www.wowaura.com/v2/foros/" target="_blank" class="gt-theme-btn gt-style-border">
+                                <span data-lang-es>Ver Todas las Noticias</span>
+                                <span data-lang-en>View All News</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="container">
+                        <div class="row g-4">
+                            <div class="col-lg-4 col-md-6">
+                                <div class="gt-news-box-items-2">
+                                    <div class="gt-thumb">
+                                        <img src="images/71-1024x683.png" alt="News">
+                                    </div>
+                                    <div class="gt-content">
+                                        <h3><a href="#"><span data-lang-es>¡Evento Fiesta del Invierno Muy Pronto!</span><span data-lang-en>Winter Veil Event Coming Soon!</span></a></h3>
+                                        <span class="gt-date">
+                                            <i class="fa-solid fa-calendar-days"></i> <span data-lang-es>28 de Noviembre, 2024</span><span data-lang-en>November 28, 2024</span>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 col-md-6">
+                                <div class="gt-news-box-items-2">
+                                    <div class="gt-thumb">
+                                        <img src="images/24-1024x768.png" alt="News">
+                                    </div>
+                                    <div class="gt-content">
+                                        <h3><a href="#"><span data-lang-es>Temporada 9 de Arena Activa</span><span data-lang-en>Arena Season 9 Now Live</span></a></h3>
+                                        <span class="gt-date">
+                                            <i class="fa-solid fa-calendar-days"></i> <span data-lang-es>25 de Noviembre, 2024</span><span data-lang-en>November 25, 2024</span>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 col-md-6">
+                                <div class="gt-news-box-items-2">
+                                    <div class="gt-thumb">
+                                        <img src="images/36-1024x768.jpg" alt="News">
+                                    </div>
+                                    <div class="gt-content">
+                                        <h3><a href="#"><span data-lang-es>Mantenimiento del Servidor Completado</span><span data-lang-en>Server Maintenance Complete</span></a></h3>
+                                        <span class="gt-date">
+                                            <i class="fa-solid fa-calendar-days"></i> <span data-lang-es>20 de Noviembre, 2024</span><span data-lang-en>November 20, 2024</span>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Newsletter Section -->
+                <section class="gt-newsletter-section fix mb-4">
+                    <div class="container">
+                        <div class="gt-newsletter-wrapper bg-cover">
+                            <div class="shape"></div>
+                            <h4>
+                                <span data-lang-es>Suscríbete a nuestro boletín para las<br>últimas actualizaciones y eventos</span>
+                                <span data-lang-en>Subscribe to our newsletter for the<br>latest updates & events</span>
+                            </h4>
+                            <form action="#">
+                                <div class="form-clt">
+                                    <input type="text" name="email" id="email" data-placeholder-es="Tu Correo Electrónico" data-placeholder-en="Your Email Address" placeholder="Tu Correo Electrónico">
+                                    <button type="submit" class="gt-theme-btn">
+                                        <span data-lang-es>Suscribirse Ahora</span>
+                                        <span data-lang-en>Subscribe Now</span>
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Footer Section -->
+                <footer class="gt-footer-section section-bg">
+                    <div class="container">
+                        <div class="gt-footer-widget-wrapper">
+                            <div class="row justify-content-between">
+                                <div class="col-xl-4 col-lg-6 col-md-12 wow fadeInUp" data-wow-delay=".2s">
+                                    <div class="gt-footer-widget-items">
+                                        <div class="gt-widget-head">
+                                            <a href="index.html" class="gt-footer-logo">
+                                                <img src="images/logoauraplano.png" alt="WoWAura" style="max-height: 80px;">
+                                            </a>
+                                        </div>
+                                        <div class="gt-footer-content">
+                                            <p>
+                                                <span data-lang-es>WoWAura es una comunidad de servidor privado de World of Warcraft dedicada a ofrecer la mejor experiencia Blizzlike de WotLK 3.3.5a. ¡Únete y revive la aventura!</span>
+                                                <span data-lang-en>WoWAura is a World of Warcraft private server community dedicated to providing the best WotLK 3.3.5a Blizzlike experience. Join us and relive the adventure!</span>
+                                            </p>
+                                            <div class="gt-social-icon d-flex align-items-center">
+                                                <a href="https://www.facebook.com/WoWAura/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                                                <a href="#"><i class="fab fa-discord"></i></a>
+                                                <a href="https://www.youtube.com/user/WowAuraUxia" target="_blank"><i class="fab fa-youtube"></i></a>
+                                                <a href="https://twitter.com/WoWAura" target="_blank"><i class="fab fa-twitter"></i></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-xl-2 col-lg-3 col-md-6 col-sm-6 wow fadeInUp" data-wow-delay=".4s">
+                                    <div class="gt-footer-widget-items">
+                                        <div class="gt-widget-head">
+                                            <h5><span data-lang-es>Enlaces Rápidos</span><span data-lang-en>Quick Links</span></h5>
+                                        </div>
+                                        <ul class="gt-list-area">
+                                            <li><a href="#home"><span data-lang-es>Inicio</span><span data-lang-en>Home</span></a></li>
+                                            <li><a href="http://www.wowaura.com/v2/foros/" target="_blank"><span data-lang-es>Foros</span><span data-lang-en>Forums</span></a></li>
+                                            <li><a href="http://www.wowaura.com/v2/foros/index.php?topic=45729.0" target="_blank"><span data-lang-es>Descargar</span><span data-lang-en>Download</span></a></li>
+                                            <li><a href="http://wow.wowaura.com/unirte.php" target="_blank"><span data-lang-es>Registrarse</span><span data-lang-en>Register</span></a></li>
+                                            <li><a href="#donate"><span data-lang-es>Donar</span><span data-lang-en>Donate</span></a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="col-xl-2 ps-lg-3 col-lg-3 col-md-6 col-sm-6 wow fadeInUp" data-wow-delay=".6s">
+                                    <div class="gt-footer-widget-items">
+                                        <div class="gt-widget-head">
+                                            <h5><span data-lang-es>Soporte</span><span data-lang-en>Support</span></h5>
+                                        </div>
+                                        <ul class="gt-list-area">
+                                            <li><a href="http://www.wowaura.com/v2/foros/" target="_blank"><span data-lang-es>Preguntas Frecuentes</span><span data-lang-en>FAQ</span></a></li>
+                                            <li><a href="https://wowaura.com/es/comenzar-a-jugar/" target="_blank"><span data-lang-es>Cómo Conectarse</span><span data-lang-en>How to Connect</span></a></li>
+                                            <li><a href="http://www.wowaura.com/v2/foros/" target="_blank"><span data-lang-es>Reportar Bug</span><span data-lang-en>Bug Report</span></a></li>
+                                            <li><a href="http://www.wowaura.com/v2/foros/" target="_blank"><span data-lang-es>Contactar Staff</span><span data-lang-en>Contact Staff</span></a></li>
+                                            <li><a href="#realm"><span data-lang-es>Estado del Servidor</span><span data-lang-en>Server Status</span></a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow fadeInUp" data-wow-delay=".8s">
+                                    <div class="gt-footer-widget-items">
+                                        <div class="gt-widget-head">
+                                            <h5><span data-lang-es>Info del Servidor</span><span data-lang-en>Server Info</span></h5>
+                                        </div>
+                                        <ul class="gt-list-area">
+                                            <li><strong>Realm:</strong> Aura (PvP)</li>
+                                            <li><strong><span data-lang-es>Expansión:</span><span data-lang-en>Expansion:</span></strong> WotLK 3.3.5a</li>
+                                            <li><strong><span data-lang-es>Tasas:</span><span data-lang-en>Rates:</span></strong> x1 Blizzlike</li>
+                                            <li><strong>Realmlist:</strong></li>
+                                            <li><code>wow.wowaura.com:3200</code></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="footer-bottom wow fadeInUp" data-wow-delay=".3s">
+                            <div class="footer-wrapper">
+                                <p>&copy; 2024 WoWAura. <span data-lang-es>Hecho con</span><span data-lang-en>Made with</span> <i class="fas fa-heart" style="color: #ff4444;"></i> <span data-lang-es>por</span><span data-lang-en>by</span> Kryons & WoWAura Staff</p>
+                                <ul class="gt-footer-list wow fadeInUp" data-wow-delay=".3s">
+                                    <li><a href="http://www.wowaura.com/v2/foros/index.php/topic,54102.0.html" target="_blank"><span data-lang-es>Política de Privacidad</span><span data-lang-en>Privacy Policy</span></a></li>
+                                    <li><a href="http://www.wowaura.com/v2/foros/index.php/topic,49031.0.html" target="_blank"><span data-lang-es>Términos de Servicio</span><span data-lang-en>Terms of Service</span></a></li>
+                                    <li><a href="http://www.wowaura.com/v2/foros/index.php/topic,49031.0.html" target="_blank"><span data-lang-es>Reglas del Servidor</span><span data-lang-en>Server Rules</span></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </footer>
+            </div>
+        </div>
+
+        <!-- All JS -->
+        <script src="assets/js/jquery-3.7.1.min.js"></script>
+        <script src="assets/js/viewport.jquery.js"></script>
+        <script src="assets/js/bootstrap.bundle.min.js"></script>
+        <script src="assets/js/jquery.nice-select.min.js"></script>
+        <script src="assets/js/jquery.waypoints.js"></script>
+        <script src="assets/js/jquery.counterup.min.js"></script>
+        <script src="assets/js/swiper-bundle.min.js"></script>
+        <script src="assets/js/jquery.meanmenu.min.js"></script>
+        <script src="assets/js/jquery.magnific-popup.min.js"></script>
+        <script src="assets/js/gsap.js"></script>
+        <script src="assets/js/gsap-scroll-to-plugin.js"></script>
+        <script src="assets/js/gsap-scroll-smoother.js"></script>
+        <script src="assets/js/gsap-scroll-trigger.js"></script>
+        <script src="assets/js/SplitText.min.js"></script>
+        <script src="assets/js/splitType.js"></script>
+        <script src="assets/js/script-gsap.js"></script>
+        <script src="assets/js/wow.min.js"></script>
+        <script src="assets/js/main.js"></script>
+
+        <!-- Custom Scripts -->
+        <script>
+            // Language Switcher
+            function setLanguage(lang) {
+                document.documentElement.lang = lang;
+                localStorage.setItem('wowaura-lang', lang);
+
+                // Update button states
+                document.querySelectorAll('.lang-btn').forEach(btn => {
+                    btn.classList.remove('active');
+                    if (btn.dataset.lang === lang) {
+                        btn.classList.add('active');
+                    }
+                });
+
+                // Update placeholders
+                document.querySelectorAll('[data-placeholder-' + lang + ']').forEach(el => {
+                    el.placeholder = el.getAttribute('data-placeholder-' + lang);
+                });
+            }
+
+            // Initialize language from localStorage or default to Spanish
+            document.addEventListener('DOMContentLoaded', function() {
+                const savedLang = localStorage.getItem('wowaura-lang') || 'es';
+                setLanguage(savedLang);
+
+                // Language button click handlers
+                document.querySelectorAll('.lang-btn').forEach(btn => {
+                    btn.addEventListener('click', function() {
+                        setLanguage(this.dataset.lang);
+                    });
+                });
+            });
+
+            // Copy Realmlist Function
+            function copyRealmlist() {
+                const realmlist = document.getElementById('realmlist').textContent;
+                const currentLang = document.documentElement.lang;
+                navigator.clipboard.writeText(realmlist).then(function() {
+                    const btn = document.querySelector('.copy-btn');
+                    const copiedText = currentLang === 'es' ? '¡Copiado!' : 'Copied!';
+                    const copyText = currentLang === 'es' ? 'Copiar' : 'Copy';
+                    btn.innerHTML = '<i class="fas fa-check"></i> ' + copiedText;
+                    setTimeout(() => {
+                        btn.innerHTML = '<i class="fas fa-copy"></i> <span data-lang-es>Copiar</span><span data-lang-en>Copy</span>';
+                        setLanguage(currentLang); // Refresh language display
+                    }, 2000);
+                });
+            }
+
+            // Counter Animation
+            $(document).ready(function() {
+                $('.counter').counterUp({
+                    delay: 10,
+                    time: 1000
+                });
+            });
+        </script>
+    </body>
+</html>
